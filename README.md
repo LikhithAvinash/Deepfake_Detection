@@ -128,18 +128,3 @@ XLA_FLAGS=--xla_gpu_cuda_data_dir=/usr/lib/nvidia-cuda-toolkit streamlit run app
 
 ---
 
-## Credits
-
-- **Developer**: [Nicolas Mayoral](https://github.com/NKAmazing) – Universidad de Mendoza student.
-- **Specialist Tutor**: Mariela Asensio.
-- **Institution**: Universidad de Mendoza – Facultad de Ingeniería.
-
----
-
-## License
-
-_(Insert license information here, e.g., MIT, GPL, etc.)_
-
----
-
-Enjoy using **Deepcatcher**! Feel free to contribute, open issues, or submit pull requests for improvements.
